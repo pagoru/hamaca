@@ -1,6 +1,6 @@
 # Hamaca
 
-A template for projects designed by humans and developed by AI agents, with git as the only interface. It is extracted from [pagoru/brisa](https://github.com/pagoru/brisa). Take notes from it when you start a new project.
+A template for projects designed by humans and developed by AI agents, with git as the only interface. It is extracted from [verano-studio/brisa](https://github.com/verano-studio/brisa). Take notes from it when you start a new project.
 
 ## The idea
 
@@ -28,7 +28,7 @@ A template for projects designed by humans and developed by AI agents, with git 
 The last line opens the new app. It needs what [development.md](template/docs/development.md) lists.
 
 ```sh
-git clone https://github.com/pagoru/hamaca
+git clone https://github.com/verano-studio/hamaca
 sh hamaca/template/scripts/new-project.sh ~/code/my-app "My App"
 cd ~/code/my-app && npm ci && npm run app
 ```

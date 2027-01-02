@@ -1,6 +1,6 @@
 # Interface
 
-The look and behavior shared by [Brisa](https://github.com/pagoru/brisa) and [Tierra](https://github.com/pagoru/tierra) is rounded cards on a darker window, a soft glow in the app's color, and glass for what floats.
+The look and behavior shared by [Brisa](https://github.com/verano-studio/brisa) and [Tierra](https://github.com/verano-studio/tierra) is rounded cards on a darker window, a soft glow in the app's color, and glass for what floats.
 
 {{NAME}} follows these docs. `app/client/` starts with the window, its border, the glass, Settings and Updates already working. The rest is described here for when it is needed. The look works for any web page. If {{NAME}} has no interface, delete `app/`, this folder and its row in [../README.md](../README.md).
 
